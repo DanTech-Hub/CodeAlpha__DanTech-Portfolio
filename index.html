@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DanTech Portfolio -- DanTech Hub</title>
+  <meta name="description" content="DanTech Portfolio -- Okonkwo Godswill, frontend dev. Dark neon portfolio with animations, projects, and contact." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- favicon -->
+  <meta name="theme-color" content="#041025" />
+</head>
+<body>
+  <!-- Sticky header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="DanTech Home">
+        <span class="logo">DanTech Portfolio</span>
+      </a>
+
+      <nav id="primary-nav" class="nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn-ghost" id="github-btn" href="https://github.com/DanTech-Hub" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Shortcut dots -->
+  <div class="shortcut-dots" aria-hidden="false">
+    <a href="#hero" title="Home" class="dot active"></a>
+    <a href="#about" title="About" class="dot"></a>
+    <a href="#skills" title="Skills" class="dot"></a>
+    <a href="#projects" title="Projects" class="dot"></a>
+    <a href="#contact" title="Contact" class="dot"></a>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="hero">
+  <div class="intro">
+    <h1>Hello there Tech Enthusiasts 👋, My name's <span>Okonkwo Godswill Chibueze</span></h1>
+    <p>Founder of <strong>DanTech Hub</strong> -- a frontend developer who builds sleek, modern, and interactive websites that redefine user experience. I craft digital products that make life easier, smarter, and faster.</p>
+    <a href="#projects" class="btn">View My Projects</a>
+  </div>
+         
+        <div class="hero-media" data-aos="fade-left">
+          <!-- Hacker avatar (picked free) -->
+          <div class="avatar-card">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Hacker avatar" />
+            <div class="avatar-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h3 class="section-title">About</h3>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a frontend developer focused on elegant UI, animation, and accessibility.
+              I help startups and creators build frontends that feel fast and delightful.
+              From responsive layouts to interactive animations (AOS + GSAP), I ship code that scales.
+              DanTech Hub is my way of mentoring others to build -- we teach, we ship, we iterate.
+            </p>
+
+            <ul class="bullets">
+              <li>Frontend: HTML, CSS, JavaScript (ES6+)</li>
+              <li>Animations: GSAP, AOS</li>
+              <li>Tooling: Git, Netlify, Chrome DevTools</li>
+              <li>Design: Responsive, Accessible, Performance-minded</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="num">12</div>
+              <div class="label">Projects shipped</div>
+            </div>
+            <div class="stat-card">
+              <div class="num">1:1</div>
+              <div class="label">Mentorship</div>
+            </div>
+            <div class="stat-card">
+              <div class="num">92%</div>
+              <div class="label">Grad satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" data-aos="fade-up">
+      <div class="container">
+        <h3 class="section-title">Skills</h3>
+        <div class="skills-grid">
+          <div class="skill">
+            <h4>HTML &amp; Semantics</h4>
+            <div class="bar"><span style="width:95%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>CSS (Layouts & Anim)</h4>
+            <div class="bar"><span style="width:92%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>JavaScript (ES6+)</h4>
+            <div class="bar"><span style="width:88%"></span></div>
+          </div>
+          <div class="skill">
+            <h4>GSAP & AOS</h4>
+            <div class="bar"><span style="width:90%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt" data-aos="fade-up">
+      <div class="container">
+        <h3 class="section-title">Projects</h3>
+        <div class="projects-grid">
+          <!-- Live project (featured) -->
+          <article class="project-card" data-aos="zoom-in">
+            <div class="project-thumb">
+                <img src="images/Project1.JPG" alt="Live project screenshot" />
+              </div>
+            <div class="project-body">
+              <h4>DanTech Hub -- Course Site</h4>
+              <p>12-week project-based course website -- deploys on Netlify, includes application form and admin dashboard.</p>
+              <div class="project-links">
+                <a class="btn-sm" href="https://DanTech-Hub.netlify.app" target="_blank" rel="noopener">Live demo</a>
+                <a class="btn-sm ghost" href="https://github.com/DanTech-Hub" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Example secondary card -->
+          <article class="project-card" data-aos="zoom-in" data-aos-delay="80">
+            <div class="project-thumb">
+              <img src="images/Project2.JPG" alt="project screenshot" />
+            </div>
+            <div class="project-body">
+              <h4>Interactive Dashboard</h4>
+              <p>Realtime UI with WebSockets and polished animations for enterprise metrics.</p>
+              <div class="project-links">
+                <a class="btn-sm" href="#" target="_blank" rel="noopener">View</a>
+                <a class="btn-sm ghost" href="#" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" data-aos="fade-up">
+      <div class="container contact-grid">
+        <div class="contact-left">
+          <h3 class="section-title">Contact</h3>
+          <p>Want to work together or ask a question? Use the form -- I'll reply within 24–48 hours.</p>
+
+          <div class="contact-info">
+            <div><strong>WhatsApp</strong>: <a href="https://wa.me/2349118403900" target="_blank" rel="noopener">Chat</a></div>
+            <div><strong>Live site</strong>: <a href="https://DanTech-Hub.netlify.app" target="_blank" rel="noopener">DanTech Hub</a></div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" autocomplete="off" aria-label="Contact form">
+          <label for="cf-name">Full name</label>
+          <input id="cf-name" name="name" type="text" placeholder="Jane Doe" required>
+
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <button type="button" id="reset-btn" class="btn btn-ghost">Reset</button>
+          </div>
+
+          <div id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="foot-left">© <span id="year"></span> DanTech Hub</div>
+      <div class="foot-right">Built with <span class="neon">HTML</span> + <span class="neon">CSS</span> + <span class="neon">JS</span></div>
+    </div>
+  </footer>
+
+  <!-- Success popup -->
+  <div id="success-popup" class="success-popup" aria-hidden="true">Message sent ✅</div>
+
+  <!-- GSAP & AOS & EmailJS -->
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
